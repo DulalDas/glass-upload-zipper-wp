@@ -2,7 +2,7 @@
 
 Download every file uploaded through your WordPress forms as one ZIP. Works with Fluent Forms, WPForms, Forminator, Gravity Forms and custom folders.
 
-![Preview](docs/preview.png)
+![Preview](screenshots/preview.png)
 
 ## Install
 
